@@ -15,7 +15,7 @@ _The changes below have some impact on game difficulty._
 
 • Fixed a bug which caused staffs of firebolt and lightning to deal a fixed amount of damage instead of a variable amount
 
-• Wands of plenty now reduce the maximum health of the target and its clone by 50%
+• Wands of plenty now reduce the maximum health of the target (including the player) and its clone by 50%
 
 • Wands of empowerment no longer increase the target's health regeneration rate
 

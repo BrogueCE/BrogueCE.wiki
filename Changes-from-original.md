@@ -31,6 +31,8 @@ _The changes below have some impact on game difficulty._
 
 * Buffed staff of protection duration. At /N max charges, the duration is now 13 x 1.4^(N-2) instead of 5 x 1.53^(N-2)
 
+* Fixed a bug which caused staff of protection, staff of poison, and protection charm to malfunction at high enchant levels
+
 * Fixed a bug which caused the bolt name from unidentified staffs or wands to be revealed when reflected
 
 * Fixed a bug which caused some staffs to appear in treasure vaults without their max charges being shown

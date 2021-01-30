@@ -25,6 +25,8 @@ _The changes below have some impact on game difficulty._
 
 * Nerfed charm of teleportation recharge time. At +1 it starts at the same value, but becomes 1 turn at +13 instead of +11
 
+* Nerfed guardian charm recharge time and buffed the duration. At each level it last for 4 additional turns but recharges in 18 fewer turns
+
 * Buffed staff of protection duration. At /N max charges, the duration is now 13 x 1.4^(N-2) instead of 5 x 1.53^(N-2)
 
 * Fixed a bug which caused the bolt name from unidentified staffs or wands to be revealed when reflected

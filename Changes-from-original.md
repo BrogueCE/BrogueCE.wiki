@@ -73,6 +73,8 @@ _The changes below have some impact on game difficulty._
 
 * Fixed a bug where some item quantities were remembered incorrectly on leaving and revisiting a level
 
+* Fixed a bug where staff of healing and ring of wisdom showed incorrect tooltip information
+
 * Fixed incorrect descriptions of remembered items when hallucinating
 
 * Fixed a rare bug on Linux where some item names would not show

@@ -41,7 +41,7 @@ _The changes below have some impact on game difficulty._
 
 ### Combat
 
-* Changed the creatures hit as collateral from a spear attack to be the same as those hit by the sweep of an axe attack. (This reincludes hitting hidden monsters)
+* Changed which monsters are hit when spear attacking. Previously, all monsters on the attacked cells would be hit, including allies. Now the monsters hit are only those that would trigger a spear attack if they were there alone. (This excludes hidden monsters)
 
 * Fixed a bug which allowed fast-attacking monsters to attack the player before falling down a chasm or hole
 

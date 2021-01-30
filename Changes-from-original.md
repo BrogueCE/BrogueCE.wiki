@@ -13,6 +13,8 @@ _The changes below have some impact on game difficulty._
 
 * Allies can no longer learn abilities from the spectral clones created by armor of multiplicity
 
+* Mutated jellies now properly keep mutations when splitting
+
 ### Items
 
 * Fixed a bug which caused staffs of firebolt and lightning to deal a fixed amount of damage instead of a variable amount

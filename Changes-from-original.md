@@ -41,7 +41,7 @@ _The changes below have some impact on game difficulty._
 
 ### Combat
 
-* Changed which monsters are hit when spear attacking. Previously, all monsters on the attacked cells would be hit, including allies. Now the monsters hit are the same as those hit by the sweep of an axe attack.
+* Fixed a bug with the spear attack pattern which resulted in hitting allies
 
 * Fixed a bug which allowed fast-attacking monsters to attack the player before falling down a chasm or hole
 

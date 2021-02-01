@@ -27,7 +27,11 @@ _The changes below have some impact on game difficulty._
 
 * Nerfed charm of teleportation recharge time. At +1 it starts at the same value, but becomes 1 turn at +13 instead of +11
 
-* Changed guardian charm recharge time and duration. At each level it last for 4 additional turns but recharges in 18 more turns
+* Charm of protection absorbs 26% less damage at all levels and the recharge time is capped to a minimum of 20 turns
+
+* Guardian charm lasts for 4 additional turns but recharges in 18 more turns at all levels
+
+* Health charm recharge time increased by 3 turns at nearly all levels
 
 * Buffed staff of protection duration. At /N max charges, the duration is now 13 x 1.4^(N-2) instead of 5 x 1.53^(N-2)
 

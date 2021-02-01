@@ -35,6 +35,8 @@ _The changes below have some impact on game difficulty._
 
 * Negation charm radius increased by 1 at all levels
 
+* Shattering charm radius increased by 4 at all levels
+
 * Buffed staff of protection duration. At /N max charges, the duration is now 13 x 1.4^(N-2) instead of 5 x 1.53^(N-2)
 
 * Fixed a bug which caused staff of protection, staff of poison, and protection charm to malfunction at high enchant levels

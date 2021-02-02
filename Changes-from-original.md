@@ -1,4 +1,4 @@
-This page is a complete list of all the changes CE has made from 1.7.5.
+This page is a complete list of all the changes CE has made from 1.7.5. This information is
 
 # Gameplay Differences
 _The changes below have some impact on game difficulty._
@@ -47,6 +47,8 @@ _The changes below have some impact on game difficulty._
 
 * Fixed a bug which caused unidentified rings to be revealed as negative in the ring description after reading a scroll of remove curse
 
+* Wands of invisibility auto-ID if they turn an monster invisible while the player has a telepathic bond
+
 ### Combat
 
 * Fixed a bug with the spear attack pattern which resulted in hitting allies
@@ -65,11 +67,19 @@ _The changes below have some impact on game difficulty._
 
 ### Mechanics
 
+* Revamped the searching system. Instead of performing a strong search only after five consecutive turns of pressing 's', you now perform a weaker, single-turn search every time you press 's', with a stronger one on the fifth. (Control+s will perform five searches, stopping if interrupted, just like old 'S'.)
+
 * Fixed a bug which caused hunting monsters to have a 97% chance to lose track of the player for each turn they spend outside of the player's stealth range, instead of the intended 3% chance
 
-* Revamped the searching system. Instead of performing a strong search only after five consecutive turns of pressing 's', you now perform a weaker, single-turn search every time you press 's', with a stronger one on the fifth.
+* Fixed a bug that could cause monkeys with keys to jump into lava
 
-* (Control+s will perform five searches, stopping if interrupted, just like old 'S'.)
+* Discordant wandering monsters no longer target the player with bolts/spells from beyond stealth range
+
+* Explosive monsters no longer explode over chasms when they would die by falling
+
+* Fixed issues with off-level monster pathing that could cause monsters to go into a corrupted state that cannot be attacked
+
+* Fast/slow monsters now move the correct distance and to the correct spot when reloading a level
 
 ### Informational
 
@@ -91,6 +101,18 @@ _The changes below have some impact on game difficulty._
 
 * Generate a complete catalog of the items, allies, and altars for a seed (see brogue --help for details on --print-seed-catalog command line usage)
 
+* Expected damage info in monster info boxes now accounts for the strength bonus from unidentified weapons
+
+* When a mutated monster is negated, the mutation label is removed from the sidebar. Excludes agile and juggernaut mutations, since they cannot be negated
+
+* Low health alerts no longer show on every turn when using autopilot or watching replays
+
+* Fixed incorrect percentage health change info in sidebar
+
+* Fixed the player's health bar showing a negative percentage when landing a hit with a transference ring equipped
+
+* Fixed incorrect percentages in the ring of wisdom tooltip
+
 ### Game Modes
 
 * Wizard mode - Start the game with the -W/--wizard command-line option to play with teleportation, immortality and overpowered items
@@ -104,9 +126,11 @@ _The changes below have no impact on game difficulty._
 
 * Improved performance and decreased CPU usage
 
-* Added support for Oryx's graphical tiles (toggle with 'G')
+* Support for graphical tiles (toggle with 'G') largely based on Oryx's tileset
 
-* The game window is freely resizable, and the best-fitting font size is automatically chosen
+* The game window is freely resizable, to perfectly fit any monitor up to 4K size; tiles and fonts auto-scale but stay sharp
+
+* High DPI displays are supported on all platforms
 
 ### Other Enhancements
 
@@ -122,18 +146,14 @@ _The changes below have no impact on game difficulty._
 
 * Pressing the PrintScreen key now saves a screenshot to the save directory
 
+* Added seed and level into default save and recording file names
+
 * Recordings are now sorted by date descending (newest on top) and all dates (high scores, saved games, recordings) are now displayed as "YYYY-MM-DD"
 
 * Added F12 and Alt+Enter as shortcuts for full-screen mode
 
-* Low health alerts no longer show on every turn when using autopilot or watching replays
-
-* Fixed incorrect percentage health change info in sidebar
-
-* Fixed the player's health bar showing a negative percentage when landing a hit with a transference ring equipped
-
-* Fixed incorrect percentages in the ring of wisdom tooltip
-
 * Added brogue-cmd.bat file for Windows. brogue.exe does not print output when run from a command prompt window, so use this script instead if you want to see it, e.g. when printing a seed catalog
 
 * (For developers) You can now take control of recordings in debug mode by pressing 'P'
+
+* Added many new command line options to specify settings on launch

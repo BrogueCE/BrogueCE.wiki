@@ -32,6 +32,12 @@ Some monsters have a spell which allows them to summon more minions. The logic o
 
 Some summoners have an ability MA_ENTER_SUMMONS. When such monsters summon minions, they actually move inside one of them (into the struct field carriedMonster) to be dropped when the host is destroyed. This is how eggs work (phoenix eggs and phylacteries). First an egg is spawned, via a normal horde with the egg as a leader and no minions. The egg is a summoner, so it summons a HORDE_IS_SUMMONED horde lead by its type, which contains the "chicken" creature (lich or phoenix) as a follower. The egg also has the entering flag, so it then moves inside the "chicken." When the chicken dies, the egg is dropped, and if enough time passes then the egg re-summons a chicken and moves inside it again.
 
+## Time
+
+Brogue processes time in ticks. Under normal conditions, each player turn is 100 ticks. The player moves first, and then monsters and the environment are processed.
+
+Any attribute that is named as a speed (such as movement speeds or attack speeds) are actually rates, i.e. periods in ticks between actions. For example, a "move speed" of 50 means moving twice as fast as a "move speed" of 100.
+
 ## Control flow
 
 A lot of Brogue's control flow is handled by function call nesting; some functions return values or set global variables which alter the control flow in the caller. UI code is mixed with game behaviour code.

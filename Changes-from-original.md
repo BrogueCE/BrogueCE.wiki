@@ -1,4 +1,4 @@
-This page is a complete list of all the changes CE has made from 1.7.5. This information is current as of CE 1.9.3
+This page is a complete list of all the changes CE has made from 1.7.5. This information is current as of CE 1.10
 
 # Gameplay Differences
 _The changes below have some impact on game difficulty._

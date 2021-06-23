@@ -15,6 +15,8 @@ _The changes below have some impact on game difficulty._
 
 * Mutated jellies now properly keep mutations when splitting
 
+* Cautious monsters now enter corridors if they have been attacked recently and are below 50% health
+
 ### Items
 
 * Fixed a bug which caused staffs of firebolt and lightning to deal a fixed amount of damage instead of a variable amount
@@ -49,6 +51,11 @@ _The changes below have some impact on game difficulty._
 
 * Wands of invisibility auto-ID if they turn an monster invisible while the player has a telepathic bond
 
+* Nerfed Staff of Obstruction by (1) preventing crystals from persisting on cells occupied by creatures, and (2) allowing hunting monsters
+to remain hunting as long as they are close enough and can see the player, even if impassable transparent terrain is between them
+
+* Increased average damage for flails by 0.5, and flails now have a 2.5% (up from 0%) chance to be runic
+
 ### Combat
 
 * Fixed a bug with the spear attack pattern which resulted in hitting allies
@@ -59,11 +66,21 @@ _The changes below have some impact on game difficulty._
 
 * Fixed a bug which caused ranged-melee attackers (e.g. goblins, salamanders) with the grappling mutation to attempt to seize non-adjacent targets. Now they only seize adjacent targets and perform normal, damage-dealing, ranged attacks on non-adjacent targets
 
+* Allies will no longer attack or cast spells at sacrifice targets
+
 ### Dungeon Generation
 
 * Captive and shackled allies are more common
 
 * Fixed a bug which caused some traps to be generated on cells with foliage, leading to odd behavior
+
+* Added a sanctuary tile in front of spark turret vaults to prevent allies from destroying the turrets
+
+* Fixed a bug where summoned minions could spawn with a carried item which was then deleted, making it unavailable for future monster drops and leading to differences in available items for players playing the same seed
+
+* Dungeon generation on ARM processors is now the same as with x86
+
+* Fixed doors sometimes being generated adjacent to one another
 
 ### Mechanics
 
@@ -80,6 +97,23 @@ _The changes below have some impact on game difficulty._
 * Fixed issues with off-level monster pathing that could cause monsters to go into a corrupted state that cannot be attacked
 
 * Fast/slow monsters now move the correct distance and to the correct spot when reloading a level
+
+* The player can fall through chasms into deep water without damage. Falling into shallow water or bog deals half the damage as hitting hard floor. 
+
+* Items can fall through chasms into lava, deep water, or another chasm
+
+* Aiming at a target now automatically aims for or avoids enemies/allies/walls, depending on the projectile type. This removes most of the need to aim for a cell beyond your intended target to get the best result. It also applies to spells cast by enemies!
+
+* Scrolls of sanctuary can now be used on brimstone and obsidian
+
+* When wearing known respiration armor, don't warn when stepping on immune gas traps
+
+* When throwing a potion, auto-targeting is now enabled only for potions known to be malevolent. When throwing a melee weapon, auto-targeting is now
+disabled
+
+* Fixed a bug with machine rooms where events (such as guardian movement) could trigger twice
+
+* Fixed a bug which slightly delayed the reset of stuck status after blinking or teleporting in or out of a web/net. Adjacent monsters at the destination were afforded a free hit while the player was "dangling helplessly" in error
 
 ### Informational
 
@@ -105,6 +139,10 @@ _The changes below have some impact on game difficulty._
 
 * When a mutated monster is negated, the mutation label is removed from the sidebar. Excludes agile and juggernaut mutations, since they cannot be negated
 
+* Wands of negation auto-ID if the bolt has an effect. A combat message is shown for any monster affected by negation
+
+* The sidebar and monster details now prominently display that a monster has been affected by negation
+
 * Low health alerts no longer show on every turn when using autopilot or watching replays
 
 * Fixed incorrect percentage health change info in sidebar
@@ -112,6 +150,14 @@ _The changes below have some impact on game difficulty._
 * Fixed the player's health bar showing a negative percentage when landing a hit with a transference ring equipped
 
 * Fixed incorrect percentages in the ring of wisdom tooltip
+
+* Repeated messages now sometimes collapse together with a count
+
+* The message archive is now larger, and can be navigated with the up and down arrow keys. Holding shift scrolls one line at a time, holding control jumps to the end
+
+* Staff descriptions now report the number of turns since their last use
+
+* Fixed a bug that caused negated weapons and armor to remain illuminated when out of line of sight
 
 ### Game Modes
 
@@ -132,11 +178,15 @@ _The changes below have no impact on game difficulty._
 
 * High DPI displays are supported on all platforms
 
+* Seeds are now 64-bits, going up to 18446744073709551615! There are now 2 billion times more dungeons to explore!
+
 ### Other Enhancements
 
 * Various improvements to playback and navigation of recordings
 
 * Added a re-throw command (T), which throws the last item at the last-chosen monster
+
+* Pressing "w" will hot-swap between recently equipped gear, enabling weapon/armor/ring juggling
 
 * Turning on autopilot requires confirmation
 
@@ -157,3 +207,13 @@ _The changes below have no impact on game difficulty._
 * (For developers) You can now take control of recordings in debug mode by pressing 'P'
 
 * Added many new command line options to specify settings on launch
+
+* Added a hybrid graphical mode that uses text for creatures and items but graphical tiles for everything else
+
+* "Untempted" feat has been added, for picking up no gold
+
+* "Mystic" feat has been renamed to "Ascetic"
+
+* Use 24-bit colors when the terminal supports it (curses build)
+
+* Brogue now starts with a reasonable window size on ultra-wide monitors

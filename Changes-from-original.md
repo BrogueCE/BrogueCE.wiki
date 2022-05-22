@@ -1,4 +1,4 @@
-This page is a complete list of all the changes CE has made from 1.7.5. This information is current as of CE 1.10
+This page is a complete list of all the changes CE has made from 1.7.5. This information is current as of CE 1.11
 
 # Gameplay Differences
 _The changes below have some impact on game difficulty._
@@ -20,8 +20,6 @@ _The changes below have some impact on game difficulty._
 ### Items
 
 * Fixed a bug which caused staffs of firebolt and lightning to deal a fixed amount of damage instead of a variable amount
-
-* Wands of plenty now reduce the maximum health of the target (including the player) and its clone by 50%
 
 * Wands of empowerment no longer increase the target's health regeneration rate
 
@@ -56,6 +54,10 @@ to remain hunting as long as they are close enough and can see the player, even 
 
 * Increased average damage for flails by 0.5, and flails now have a 2.5% (up from 0%) chance to be runic
 
+* Increased the minimum damage absorbed by the absorption runic from 0 to 1
+
+* When the player is telepathic, correct monsters are shown when also hallucinating
+
 ### Combat
 
 * Fixed a bug with the spear attack pattern which resulted in hitting allies
@@ -82,6 +84,8 @@ to remain hunting as long as they are close enough and can see the player, even 
 
 * Fixed doors sometimes being generated adjacent to one another
 
+* Fix a bug which prevented sacrifice monsters from spawning on depth 21
+
 ### Mechanics
 
 * Revamped the searching system. Instead of performing a strong search only after five consecutive turns of pressing 's', you now perform a weaker, single-turn search every time you press 's', with a stronger one on the fifth. (Control+s will perform five searches, stopping if interrupted, just like old 'S'.)
@@ -91,6 +95,8 @@ to remain hunting as long as they are close enough and can see the player, even 
 * Fixed a bug that could cause monkeys with keys to jump into lava
 
 * Discordant wandering monsters no longer target the player with bolts/spells from beyond stealth range
+
+* Fixed a bug which prevented a discorded ally from returning to normal after losing a stolen item in deep water
 
 * Explosive monsters no longer explode over chasms when they would die by falling
 
@@ -102,7 +108,7 @@ to remain hunting as long as they are close enough and can see the player, even 
 
 * Items can fall through chasms into lava, deep water, or another chasm
 
-* Aiming at a target now automatically aims for or avoids enemies/allies/walls, depending on the projectile type. This removes most of the need to aim for a cell beyond your intended target to get the best result. It also applies to spells cast by enemies!
+* Aiming at a target now automatically aims for or avoids enemies/allies/walls/unknown cells, depending on the projectile type. This removes most of the need to aim for a cell beyond your intended target to get the best result. It also applies to spells cast by enemies!
 
 * Scrolls of sanctuary can now be used on brimstone and obsidian
 
@@ -114,6 +120,12 @@ disabled
 * Fixed a bug with machine rooms where events (such as guardian movement) could trigger twice
 
 * Fixed a bug which slightly delayed the reset of stuck status after blinking or teleporting in or out of a web/net. Adjacent monsters at the destination were afforded a free hit while the player was "dangling helplessly" in error
+
+* Resurrection altars prioritize allies by number of times empowered, instead of by most recent death. In the case of a tie, they choose the monster type which is found deepest in the dungeon.
+
+* Autopilot is stopped when an item is stolen or a health alert is displayed
+
+* Fixed over-cautious pathing through deeper dungeon levels when revealed by magic mapping
 
 ### Informational
 
@@ -158,6 +170,16 @@ disabled
 * Staff descriptions now report the number of turns since their last use
 
 * Fixed a bug that caused negated weapons and armor to remain illuminated when out of line of sight
+
+* Items are automatically identified when it is possible to deduce them from the discovered items screen
+
+* Potions of hallucination are identified when thrown if all benevolent potions are either identified or magic-detected
+
+* When "display stealth range" is on, lit and dark areas are shown more clearly
+
+* Items which were taken from a vault now have a note indicating this in their item description
+
+* Identified +0 armor is prefixed with a +0, just like weapons
 
 ### Game Modes
 
@@ -217,3 +239,5 @@ _The changes below have no impact on game difficulty._
 * Use 24-bit colors when the terminal supports it (curses build)
 
 * Brogue now starts with a reasonable window size on ultra-wide monitors
+
+* Fixed a bug in the terminal version where commands that use the control key (such as Ctrl+S for long search) were not working

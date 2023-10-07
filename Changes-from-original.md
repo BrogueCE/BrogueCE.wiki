@@ -58,7 +58,13 @@ to remain hunting as long as they are close enough and can see the player, even 
 
 * When the player is telepathic, correct monsters are shown when also hallucinating
 
+* Fixed an issue where unidentified rings could have higher bonuses than they would have once identified
+
+* Fixed an issue where unidentified positive rings would be 1 enchant lower than they should
+
 ### Combat
+
+* The rapier lunge attack works against invisible enemies when you are telepathic
 
 * Fixed a bug with the spear attack pattern which resulted in hitting allies
 
@@ -86,6 +92,8 @@ to remain hunting as long as they are close enough and can see the player, even 
 
 * Fix a bug which prevented sacrifice monsters from spawning on depth 21
 
+* Levers are now indestructible via shattering and tunneling, which would leave some vaults impossible to open.
+
 ### Mechanics
 
 * Revamped the searching system. Instead of performing a strong search only after five consecutive turns of pressing 's', you now perform a weaker, single-turn search every time you press 's', with a stronger one on the fifth. (Control+s will perform five searches, stopping if interrupted, just like old 'S'.)
@@ -108,6 +116,10 @@ to remain hunting as long as they are close enough and can see the player, even 
 
 * Items can fall through chasms into lava, deep water, or another chasm
 
+* Items falling from the previous level will now trigger any traps they land on
+
+* Items and monsters falling from the previous level will no longer fall into reward rooms
+
 * Aiming at a target now automatically aims for or avoids enemies/allies/walls/unknown cells, depending on the projectile type. This removes most of the need to aim for a cell beyond your intended target to get the best result. It also applies to spells cast by enemies!
 
 * Scrolls of sanctuary can now be used on brimstone and obsidian
@@ -126,6 +138,8 @@ disabled
 * Autopilot is stopped when an item is stolen or a health alert is displayed
 
 * Fixed over-cautious pathing through deeper dungeon levels when revealed by magic mapping
+
+* Autoexplore no longer walks through dangerous gases when wearing unidentified respiration armor
 
 ### Informational
 
@@ -181,14 +195,24 @@ disabled
 
 * Identified +0 armor is prefixed with a +0, just like weapons
 
+* Updated rapier description to use 'triple damage' instead of 'treble damage'
+
+* Lumenstones are worth 500 gold on death, instead of 0
+
 ### Game Modes
 
-* Wizard mode - Start the game with the -W/--wizard command-line option to play with teleportation, immortality and overpowered items
+* Wizard mode - Play with teleportation, immortality, and overpowered items. From the main menu choose Play > Change Mode > Wizard. Or start the game with the -W/--wizard command-line option.
 
 # Non-Gameplay Differences
 _The changes below have no impact on game difficulty._
 
 ### Notable Enhancements
+
+* Added support for game variants
+
+* Added the Rapid Brogue game variant. Fast-paced and a quarter-length of classic Brogue.
+
+* Switch game modes from the main menu (normal/easy/wizard)
 
 * Improved stability. Game crashes and out-of-sync errors are rare
 
@@ -241,3 +265,5 @@ _The changes below have no impact on game difficulty._
 * Brogue now starts with a reasonable window size on ultra-wide monitors
 
 * Fixed a bug in the terminal version where commands that use the control key (such as Ctrl+S for long search) were not working
+
+* Added a -vn command-line option to play a replay headlessly

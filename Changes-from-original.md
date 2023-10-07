@@ -120,6 +120,8 @@ to remain hunting as long as they are close enough and can see the player, even 
 
 * Items and monsters falling from the previous level will no longer fall into reward rooms
 
+* You are now prompted when stepping onto a chasm tile with Mangrove Dryad vines on it, since you fall through them
+
 * Aiming at a target now automatically aims for or avoids enemies/allies/walls/unknown cells, depending on the projectile type. This removes most of the need to aim for a cell beyond your intended target to get the best result. It also applies to spells cast by enemies!
 
 * Scrolls of sanctuary can now be used on brimstone and obsidian
@@ -137,9 +139,13 @@ disabled
 
 * Autopilot is stopped when an item is stolen or a health alert is displayed
 
+* Auto-explore now avoids items on candle-lit altars outside of vaults
+
 * Fixed over-cautious pathing through deeper dungeon levels when revealed by magic mapping
 
-* Autoexplore no longer walks through dangerous gases when wearing unidentified respiration armor
+* Auto-explore no longer walks through dangerous gases when wearing unidentified respiration armor
+
+* Fixed an issue with beckoning bolt paths. This could cause mirrored totems to instakill the player and made it difficult to target enemies behind obstacles
 
 ### Informational
 
@@ -195,13 +201,15 @@ disabled
 
 * Identified +0 armor is prefixed with a +0, just like weapons
 
+* Changed the graphic and description of statues that can be broken with shattering, to clearly distinguish them from regular statues
+
 * Updated rapier description to use 'triple damage' instead of 'treble damage'
 
 * Lumenstones are worth 500 gold on death, instead of 0
 
 ### Game Modes
 
-* Wizard mode - Play with teleportation, immortality, and overpowered items. From the main menu choose Play > Change Mode > Wizard. Or start the game with the -W/--wizard command-line option.
+* Wizard mode - Play with teleportation, immortality, overpowered items, the ability to create any item or monster. From the main menu choose Play > Change Mode > Wizard. Or start the game with the -W/--wizard command-line option.
 
 # Non-Gameplay Differences
 _The changes below have no impact on game difficulty._

@@ -2,7 +2,7 @@ The process for maintainers.
 
 1.  Try to give any downstreams (Web,  iPad) a heads-up in advance.
 1.  If minor version: merge release into master. Remove all version guards.
-1.  Update versions in Rogue.h, Info.plist.
+1.  Update versions in Rogue.h, Info.plist, variants, and seed catalog dungeon version.
 1.  Run `tools/bullet-points changes/*.md`, fix formatting, rephrase, and add entry to CHANGELOG.md.
 1.  Delete changes files.
 1.  Commit and push to gha-build branch.

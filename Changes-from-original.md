@@ -5,7 +5,11 @@ _The changes below have some impact on game difficulty._
 
 ### Monsters
 
-* Dar priestesses are now included in the 'Mage' monster class. A weapon of mage slaying will instantly kill them, and armor of mage immunity will provide invulnerability to their feeble attacks.
+* A discordant ally will no longer swap places with the player and can be attacked (requires player confirmation)
+
+* Fixed an issue that prevented allies (e.g. kraken) from learning abilities from monsters that die in certain terrain (e.g. deep water)
+
+* Dar priestesses are now included in the 'Mage' monster class. A weapon of mage slaying will instantly kill them, and armor of mage immunity will provide invulnerability to their feeble attacks
 
 * Goblin conjurers no longer have the spear attack pattern in contradiction with their attack message
 
@@ -18,6 +22,10 @@ _The changes below have some impact on game difficulty._
 * Cautious monsters now enter corridors if they have been attacked recently and are below 50% health
 
 ### Items
+
+* Drinking a strength potion now causes weakness to be removed from a character immediately, so that receiving another weakening attack on the same turn does not completely negate the potion
+
+* Fixed a bug where Jellies would split when hit with a slaying or quietus weapon. They now die without splitting
 
 * Fixed a bug which caused staffs of firebolt and lightning to deal a fixed amount of damage instead of a variable amount
 
@@ -64,6 +72,10 @@ to remain hunting as long as they are close enough and can see the player, even 
 
 ### Combat
 
+* Allies can now spear attack over the player
+
+* Monsters with a spear or whip attack can no longer attack around corners
+
 * The rapier lunge attack works against invisible enemies when you are telepathic
 
 * Fixed a bug with the spear attack pattern which resulted in hitting allies
@@ -95,6 +107,36 @@ to remain hunting as long as they are close enough and can see the player, even 
 * Levers are now indestructible via shattering and tunneling, which would leave some vaults impossible to open.
 
 ### Mechanics
+
+* Fixed a bug where a closed door affected by descent would no longer be visible but would still block visibility. They now remain visible.
+
+* The auto-targeting system now understands much more about whether the used item will have an effect, and skips target where it won't. This includes taking into account reflection, fire immunity, health (for domination and healing), negatable abilities, proximity (for beckoning), and weapon immunity.
+
+* When using a known staff of tunneling, turrets and sentinels will now be auto-targeted.
+
+* Fixed issues where auto-targeting leaked information about an unknown staff or wand
+
+* Fixed a bug where items in deep water could drift diagonally through walls. Items can now only drift to an available adjacent cell.
+
+* Fixed a bug where shattering failed to destroy sentinels at the edge of the dungeon
+
+* When arriving on a level with items "obstructing" the stairs, the player now appears by the stairs like normal, on top of the item, instead of being placed on a nearby free cell. A message is displayed describing the item.
+
+* Monsters that are summoned by allies (furies, phantoms, vampire bats) are no longer eligible for resurrection. Only the summoner will be resurrected.
+
+* Fixed a bug which treated obsidian as shallow water, allowing a kraken to both traverse it and seize monsters or the player standing in it
+
+* Destroying a phoenix egg or phylactery now counts toward weapon auto-ID
+
+* Removed nearly impossible feats 'Pacifist', 'Archivist', 'Indomitable', and 'Ascetic'
+
+* The 'Paladin' feat is no longer lost when the player is unaware of the monster, the player is seized, the monster is generated immobile (totems, turrets, etc.), or the monster is immune to physical attacks
+
+* The 'Companion' feat now requires exploring only (approximately) 13 floors with an ally instead of 20. Exploration is measured by the number of newly discovered traversable squares while an ally is within one floor of the player.
+
+* The 'Pure Mage' feat now allows the player to attack with their fists. Good luck with that.
+
+* Resurrection altars now function differently for phoenixes and liches. The phoenix egg or phylactery will be revived instead, and the ability to turn into a phoenix or lich restored. Similarly, a vampire's ability to spawn vampire bats will be restored.
 
 * Revamped the searching system. Instead of performing a strong search only after five consecutive turns of pressing 's', you now perform a weaker, single-turn search every time you press 's', with a stronger one on the fifth. (Control+s will perform five searches, stopping if interrupted, just like old 'S'.)
 
@@ -148,6 +190,28 @@ disabled
 * Fixed an issue with beckoning bolt paths. This could cause mirrored totems to instakill the player and made it difficult to target enemies behind obstacles
 
 ### Informational
+
+* Changed the color of the message when you try to pick up an item when your inventory is full, so it stands out more
+
+* Staves and wands that affect allies are now displayed correctly on the discovered items screen
+
+* If the player occupies a location with an item, the item is now shown in the sidebar. Additionally, the item is included in the description when inspecting the player's location.
+
+* When inspecting a location, item descriptions now include details if space permits.
+
+* A weapon of slaying now includes a note that the weapon doesn't degrade when attacking an acidic monster in the slaying class.
+
+* Changed the ability description for some monsters to differentiate those that can sometimes reflect magic spells from those that always reflect spells back at the caster.
+
+* The monster details window now includes information about the effect of negation if the player has a known means to negate the monster.
+
+* The monster details window now includes information about the effect of tunneling or shattering if the player has such a staff.
+
+* When an inanimate monster (e.g. turret or totem) is negated, a combat message is now displayed and the sidebar will show the negated status.
+
+* Players can now view summary statistics of games played by selecting the "Game Stats" option from the "View" menu. Statistics are collected only for games played since the menu option became available.
+
+* Added a new "Feats" menu option that shows a screen with all the feats and whether the player has achieved or failed them
 
 * The "blue" player-to-monster combat information is now displayed in ally tooltips (so you can more easily assess how much health they have)
 
@@ -215,6 +279,8 @@ disabled
 _The changes below have no impact on game difficulty._
 
 ### Notable Enhancements
+
+* Animations such as auto-explore and using a staff now run at a consistent speed
 
 * Added support for game variants
 

@@ -5,7 +5,7 @@ _The changes below have some impact on game difficulty._
 
 ### Monsters
 
-* A discordant ally will no longer swap places with the player and can be attacked (requires player confirmation)
+* A discordant ally will no longer swap places with the player and can be attacked. Attacks require player confirmation and will not make the ally an enemy.
 
 * Fixed an issue that prevented allies (e.g. kraken) from learning abilities from monsters that die in certain terrain (e.g. deep water)
 

@@ -280,8 +280,6 @@ _The changes below have no impact on game difficulty._
 
 ### Notable Enhancements
 
-* Animations such as auto-explore and using a staff now run at a consistent speed
-
 * Added support for game variants
 
 * Added the Rapid Brogue game variant. Fast-paced and a quarter-length of classic Brogue.
@@ -303,6 +301,8 @@ _The changes below have no impact on game difficulty._
 ### Other Enhancements
 
 * Various improvements to playback and navigation of recordings
+
+* Animations such as auto-explore and using a staff now run at a consistent speed
 
 * Added a re-throw command (T), which throws the last item at the last-chosen monster
 

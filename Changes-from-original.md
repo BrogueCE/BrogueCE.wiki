@@ -116,7 +116,7 @@ to remain hunting as long as they are close enough and can see the player, even 
 
 * Fixed issues where auto-targeting leaked information about an unknown staff or wand
 
-* Fixed a bug where items in deep water could drift diagonally through walls. Items can now only drift to an available adjacent cell.
+* Fixed a bug where items in deep water could drift through walls. Items can now only drift to an available adjacent cell.
 
 * Fixed a bug where shattering failed to destroy sentinels at the edge of the dungeon
 

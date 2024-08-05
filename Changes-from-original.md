@@ -5,8 +5,6 @@ _The changes below have some impact on game difficulty._
 
 ### Monsters
 
-* A discordant ally will no longer swap places with the player and can be attacked. Attacks require player confirmation and will not make the ally an enemy.
-
 * Fixed an issue that prevented allies (e.g. kraken) from learning abilities from monsters that die in certain terrain (e.g. deep water)
 
 * Dar priestesses are now included in the 'Mage' monster class. A weapon of mage slaying will instantly kill them, and armor of mage immunity will provide invulnerability to their feeble attacks
@@ -77,6 +75,10 @@ to remain hunting as long as they are close enough and can see the player, even 
 * Monsters with a spear or whip attack can no longer attack around corners
 
 * The rapier lunge attack works against invisible enemies when you are telepathic
+
+* A discordant ally will no longer swap places with the player and can be attacked. Attacks require player confirmation and will not make the ally an enemy.
+
+* Discordant allies that cast negation will no longer target other discordant allies for the sole purpose of negating the discordant status. They will still target discordant allies if negation will also have a harmful effect, such as removing haste.
 
 * Fixed a bug with the spear attack pattern which resulted in hitting allies
 

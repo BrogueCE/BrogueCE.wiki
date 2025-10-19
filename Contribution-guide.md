@@ -1,4 +1,4 @@
-So, you want to help develop Brogue CE? Thank you!
+Thanks for your interest in helping to develop Brogue CE.
 
 We have a Discord server for contributors; feel free to join it:
 <https://discord.gg/8pxE4j8>
@@ -12,14 +12,12 @@ For general help on using GitHub: <https://docs.github.com/>
 
 ## How you can help
 
-- **Test** the latest changes on the *master* branch, and let us know what you
-  think and report any bugs you run into! See [[Playing dev versions]].
+- **Test** the latest changes, and let us know what you
+  think and report any bugs you run into. See [[Playing dev versions]].
 
-- **Fix bugs.** See issues labelled *bug*. (Also see *good first issue* for
-  suggested starter fixes.)
+- **Fix bugs.** See issues labelled "bug". (Also see the "good first issue" label for suggested starter fixes.)
 
-- **Implement approved features.** Tickets with the *enhancement* label have
-  been greenlit and just need someone to pick them up!
+- **Implement features.** Tickets with the "enhancement" label are considered to be welcome additions and just need someone to pick them up.
 
 - **Add detail to ideas and tickets.** Unlabeled but open tickets just need some
   more attention or discussion to decide what they really mean and whether we
@@ -27,29 +25,23 @@ For general help on using GitHub: <https://docs.github.com/>
   description can be useful to figure out edge cases and also helps whoever
   might implement it.
 
-- **Improve the tiles** or make new alternative tile sets.
+- **Improve the tiles** (`bin/assets/tiles.png`) or make new alternative tile sets.
 
 ## Pull request guide
 
 ### Base branch
 
-Brogue CE version numbers follow 1.MINOR.PATCH. Except in rare circumstances,
-gameplay changes are only allowed in minor releases.
-
 PRs should be based on:
 
-* *master* for significant gameplay changes for the next minor-point release
-* *release* for bug fixes and less significant changes, for the next patch
-  release. It is merged into *master* periodically.
-
-If you need to change gameplay code on branch 'release', use the `BROGUE_VERSION_ATLEAST` macro defined in Rogue.h to avoid breaking previous replays.
+* "master" for gameplay changes or anything which breaks replays, for the next 1.Y version
+* "release" for anything which doesn't break replays, for the next 1.y.Z version
 
 ### Commits
 
 I squash most PRs to one commit, so you can work how you like on your branch.
 
-For multi-commit PRs, I find a clear Git history very beneficial to work with, so I care quite a bit
-about how they are presented. 
+If you specifically want your PR to be merged as multiple commits, I find a clear Git history very beneficial to work with, so I care quite a bit
+about how they are presented.
 
 Please read my [tips for using Git effectively][Git guidance], which can be
 considered guidelines for contributing to this project.
@@ -67,12 +59,14 @@ multiple commits, add it in a separate commit.
 
 ## Code style
 
+New code should follow these guidelines:
+
 - Use 4 spaces of indentation.
 - Be consistent with formatting (pay attention to whitespace between brackets,
   commas, etc.) and try to follow how existing code looks.
 - Declare functions and variables local to a file as `static`.
-- Prefer `int` over `short` in new integer declarations.
-- Some existing code declares all variables at the top of functions, but this isn't necessary to replicate.
+- Use `int` for generic integer declarations, not `short` like a lot of existing code does.
+- Do not pre-declare all variables at the top of functions, like some existing code does; declare them naturally, where needed.
 - Use braces for control structures on multiple lines:
 
   ```c

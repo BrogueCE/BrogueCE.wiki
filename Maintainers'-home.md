@@ -1,6 +1,4 @@
-I (tmewett) have started to expand maintainership to a team of long-term, trusted contributors. This is the home page for that team.
-
-The current maintainers are tmewett, zenzombie, flend, nstoddard. Thank you all for all your work on CE!
+I (tmewett) have started to expand maintainership to a team of long-term, trusted contributors. This is the home page for that team. Thank you all for all your work on CE!
 
 Between us all, the maintainers are responsible for:
 

@@ -27,6 +27,10 @@ For general help on using GitHub: <https://docs.github.com/>
 
 - **Improve the tiles** (`bin/assets/tiles.png`) or make new alternative tile sets.
 
+## AI policy
+
+We accept AI-generated code. We also accept AI-generated code comments, commit messages, and PR descriptions, but prefer them to be human-written. Please don't use AI in discussions on GitHub and on the Discord. You must disclose which aspects of your work are AI-generated.
+
 ## Pull request guide
 
 ### Base branch

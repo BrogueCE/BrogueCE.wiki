@@ -70,6 +70,7 @@ New code should follow these guidelines:
   commas, etc.) and try to follow how existing code looks.
 - Declare functions and variables local to a file as `static`.
 - Use `int` for generic integer declarations, not `short` like a lot of existing code does.
+- Avoid `long` as it's different sizes on different platforms. Use `int` for 32-bit ints and `int64_t`/`uint64_t` for 64-bit ints.
 - Do not pre-declare all variables at the top of functions, like some existing code does; declare them naturally, where needed.
 - Use braces for control structures on multiple lines:
 
@@ -127,3 +128,4 @@ New code should follow these guidelines:
       ...
   }
   ```
+- Try to limit each line to no more than 100 characters.

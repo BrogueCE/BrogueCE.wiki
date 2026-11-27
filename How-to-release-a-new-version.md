@@ -1,6 +1,6 @@
 The process for maintainers.
 
-Search the Git history for commits beginning with "Prepare" for examples.
+Search the Git history for commits beginning with "Prepare" for examples. (Example major release [Prepare v1.15](https://github.com/tmewett/BrogueCE/commit/2f4c18bb48e242d2a9221c3fd8c0f84fcceed526) and minor release [Prepare v1.15.1](https://github.com/tmewett/BrogueCE/commit/1ba4240b7a928ddf0ffb772717bf1d433cd63804))
 
 1.  Try to give any downstreams (Web, iPad) a heads-up in advance.
 1.  Ensure 'release' and 'master' branches are clean of local changes and up-to-date with the remote.

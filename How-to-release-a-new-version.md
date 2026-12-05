@@ -32,8 +32,8 @@ Search the Git history for commits beginning with "Prepare" for examples. (Examp
     - git rm changes/*.md
 1.  Commit all above and push the 'gha-build' branch.
     - git add .
-    - git commit -m "..."
-    - git push
+    - git commit -m "Prepare vX.Y.Z"
+    - git push origin HEAD
 1.  Download artifacts from gha-build Action. Test with `tools/gha-release` or equivalent.
     - https://github.com/tmewett/BrogueCE/actions
 1.  Make version tag `vX.Y` or `vX.Y.Z`.

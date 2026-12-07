@@ -74,3 +74,4 @@ Search the Git history for commits beginning with "Prepare" for examples. (Examp
         {changelog}
 1.  Post to roguelikes Discord.
 1.  If minor-level version: cross-post to /r/roguelikes.
+1.  Add a new entry to the table on [the wiki](https://brogue.wiki/wiki/Main_Page).
